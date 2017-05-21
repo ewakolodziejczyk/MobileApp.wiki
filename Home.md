@@ -1,6 +1,6 @@
 # Witamy na Wiki naszej aplikacji 'Challenge App'!
 
-### Z poniższej listy wybierz interesujący Cię temat, lub zagadnienia dotyczące naszej aplikacji:
+### Z poniższej listy wybierz interesujący Cię temat, lub zagadnienie dotyczące naszej aplikacji:
 1.  _**[[O aplikacji|1. Challenge App]]**_
 2.  _**[[Strona główna|2. Strona główna]]**_
 3.  _**[[Rejestracja|3. Rejestracja]]**_
