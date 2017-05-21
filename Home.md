@@ -8,3 +8,5 @@
 5.  _**[[Menu wyzwań|5. Menu wyzwań]]**_
 6.  _**[[Tworzenie wyzwania|6. Tworzenie wyzwania]]**_
 7.  _**[[Podejmowanie wyzwania|7. Podejmowanie wyzwania]]**_
+
+Aby wrócić do głównego repozytorium kliknij _**[[tutaj](https://github.com/ewakolodziejczyk/MobileApp)]**_
